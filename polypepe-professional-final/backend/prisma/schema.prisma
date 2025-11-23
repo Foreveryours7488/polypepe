@@ -1,0 +1,18 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  walletAddress String   @id
+  balance       Int      @default(0)
+  nextMineAt    DateTime @default(now())
+  nonce         String?
+  role          String   @default("user")
+  banned        Boolean  @default(false)
+  createdAt     DateTime @default(now())
+}

@@ -1,0 +1,7 @@
+
+:root{--bg:#0b1020;--card:#0f1724;--accent:#7c3aed;--muted:#9aa4b2}
+html,body,#__next{height:100%} body{margin:0;font-family:Inter,system-ui,Roboto;background:linear-gradient(180deg,var(--bg),#05060a);color:#e6eef8}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+.btn{background:var(--accent);padding:12px 16px;border-radius:10px;border:none;color:white;font-weight:600;cursor:pointer}
+@media(max-width:720px){.container{padding:12px}}
